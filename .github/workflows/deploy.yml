@@ -33,5 +33,5 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           local-dir: ./dist/
           # Change this to the path where your dashboard files should live
-          server-dir: /public_html/
+          server-dir: ./
           state-name: .ftp-deploy-sync-state.json
