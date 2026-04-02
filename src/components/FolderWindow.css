@@ -1,0 +1,32 @@
+/* FolderWindow Styles */
+
+.folder-window {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.folder-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 4px 8px;
+    background-color: var(--retro-white);
+    font-size: var(--font-size-base);
+    font-weight: normal;
+    flex-shrink: 0;
+}
+
+.folder-info {
+    font-weight: bold;
+}
+
+.folder-disk-info {
+    color: var(--retro-gray-dark);
+}
+
+.folder-content {
+    flex: 1;
+    background-color: var(--retro-white);
+    padding: 8px;
+    overflow: auto;
+}
