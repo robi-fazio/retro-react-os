@@ -16,7 +16,7 @@ function SplashScreen({ onStart }) {
                         <circle cx="30" cy="45" r="3" fill="black" />
                     </svg>
                 </div>
-                <h1 className="splash-title no-select">Welcome to RetroOS</h1>
+                <h1 className="splash-title no-select">Welcome to My Life's Dashboard! RetroOS</h1>
                 <button className="splash-button" onClick={onStart}>
                     Start
                 </button>
